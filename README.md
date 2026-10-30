@@ -45,3 +45,6 @@ Contains Kubernetes manifests, ArgoCD configurations, and AWS deployment scripts
 
 ---
 
+
+## Part of
+[food-on-wheels-org/README](https://github.com/food-on-wheels-org/README), the overview of the full application.
